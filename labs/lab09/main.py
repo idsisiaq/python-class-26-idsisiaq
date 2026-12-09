@@ -2,14 +2,29 @@
 # Include your course number, student first and last name, and date in the comment header
 # CS31, Manav Patel, 11/18/26
 def main():
+    print("* * Account Validation Program * * ")
+    print()
+
     full_name = get_full_name()
     print()
     
     password = get_password()
     print()
+
+    # Validate email address - must have @ and end in .com
+
+    email_address = get_email_address()
+
+
+    # Validate phone numer - contain only 10 digits - remove anyother non-digit characters
+
+    phone_number = get_phone_number()
     
-    first_name = get_first_name(full_name)   
-    print(f"Hi {first_name}, thanks for creating an account.")             
+    first_name = get_first_name(full_name) 
+    print("Account Created Successfully!")  
+    print(f"Hi {first_name}, thanks for creating an account.")       
+    print(f"We will text your confimation code to this number: {phone_number}. Have a great day!")   
+    print()   
     
 def get_full_name():
     while True:
@@ -39,6 +54,39 @@ def get_password():
                   f"with at least one digit and one uppercase letter.")
         else:
             return password
+
+def get_email_address():
+
+    while True:
+        email = input("Enter email address:   ").strip()
+        at_index = email.find("@")
+        dotcom_index = email.find(".com", at_index)
+
+        if at_index == -1 or dotcom_index == -1:
+            print("Please enter a valid email address.")
+        else:
+            return email
         
+def get_phone_number():
+
+    while True:
+        phone_number = input("Enter phone number:    ").strip()
+
+        for char in " -()./":
+            phone_number = phone_number.replace(char, "")
+        if len(phone_number) != 10 or phone_number.isdigit() == False:
+            print("Please enter a 10-digit phone number.")
+
+        else:
+            phone_number = phone_number[0:3] + "." + phone_number[3:6] + "." + phone_number[6:]
+            return phone_number
+
+
+            
+
+
+
+
+
 if __name__ == "__main__":
     main() 
