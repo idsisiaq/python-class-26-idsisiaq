@@ -190,9 +190,11 @@ def search():
     # Loop to check if the last name exist
     for i in humans:
         if i[2].lower() == search_last_name:
+            if found == 0:
+                print("Starting search for humans with last name: " + "'"+search_last_name.capitalize()+"'...")
+                print()
             
-            print("Starting search for humans with last name: " + "'"+search_last_name.capitalize()+"'...")
-            print()
+
             print(i[2] + ", " + i[1] + " | Pod: " + i[6])
 
             print("Notes: " + i[7])
@@ -285,7 +287,7 @@ def delete():
 
 # Sample data 
 sample_data = [["1241", "John", "Snow", "36","john.snow1241@marsmission.com", "D*3fagH1",  "Pod A - 1", "Claims to have seen a UFO once."],
-            ["1821", "Mark", "zuckerberg", "38", "mark.zuckerberg1821@marsmission.com", "L$5h!kP9",  "Pod A - 2", "Has a pet tarantula."],
+            ["1821", "Mark", "Zuckerberg", "38", "mark.zuckerberg1821@marsmission.com", "L$5h!kP9",  "Pod A - 2", "Has a pet tarantula."],
             ["7642", "Neil", "Armstrong", "45", "neil.armstrong7642@marsmission.com", "M$6i!lQ0", "Pod A - 3", "Has a photographic memory."],
             ["4692", "Jose", "Garcia", "38", "jose.garcia4692@marsmission.com", "N$$7jmR1", "Pod A - 4", "Has a collection of rare coins."],
             ["9821", "Mary", "Johnson", "35", "mary.johnson9821@marsmission.com", "O$8k!nS2", "Pod A - 5", "Can play piano, guitar, and drums."],
