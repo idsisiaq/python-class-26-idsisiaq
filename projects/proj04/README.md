@@ -3,7 +3,7 @@ Inputs:
     First Name(str): Bobby  
     Last Name(str): Lee
     Age(str): 57
-  Output:
+Output:
     Human added successfully!
     Name:      Bobby Lee
     Age:       57
@@ -16,7 +16,7 @@ Inputs:
     
     
    #2
-   Inputs:
+  Inputs:
      First name(str): 211 or (symbol)
   Output:
      Invalid name. Please use letters only.
