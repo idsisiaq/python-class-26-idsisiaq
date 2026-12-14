@@ -177,7 +177,7 @@ def search():
     for row in csv.reader(file):
         humans.append(row)
     file.close()
-    print(humans)
+   
     search_last_name = input("\nEnter the last name of the human to search for: ").strip().lower()
 
     found = 0
