@@ -109,11 +109,15 @@ def add_human():
     last_name = last_name.capitalize()
 
     age = ""
-    while age == "":
+    while age == "" or age == "0":
         age = input("Age: ").strip()
         if age.isdigit() == False:
             print("Invalid age. Please enter a valid number.")
             age = ""
+        if age == "0":
+            print("Invalid age. Please enter a valid number.")
+            age = ""
+
 
     # Call the funtions for random id password and pod
     id = id_generator(humans)
