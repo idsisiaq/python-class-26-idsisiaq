@@ -1,65 +1,105 @@
-# Test Number 1: Add a new human    
-Inputs:
-    First Name(str): Bobby  
-    Last Name(str): Lee
-    Age(str): 57
-Output:
-    Human added successfully!
-    Name:      Bobby Lee
-    Age:       57
-    ID:        7666
-    Email:     bobby.lee7666@marsmission.com
-    Password:  h9$S2Q!$
-    Pod:       Pod B - 4
-    Note:      Is a published author.
-   
-    
-    
-   #2
-  Inputs:
-     First name(str): 211 or (symbol)
-  Output:
-     Invalid name. Please use letters only.
-     (Prompt) First Name
+# Test Number 1: Add a New Human
 
-  #3
-  Inputs:
-    Age(str) = 0 or letter or symbol or negative number(-1,-2,-3,-4)
-  Output:
-    Invalid age. Please enter a valid number.
-    (prompt) Age: 
+## Case 1: Valid Input
 
+**Inputs:**
 
-# Test Number 2: Search for a human
-  Inputs:
-    Last Name(str): Snow
+- First Name (string): `Bobby`
+- Last Name (string): `Lee`
+- Age (string): `57`
 
-  Output:
-    Snow, John | Pod: Pod A - 1
-    Notes: Claims to have seen a UFO once.
+**Output:**
 
-  Input:
-    Last Name(str): (Name that does not exist or letter and symbols) 
+```text
+Human added successfully!
+Name:      Bobby Lee
+Age:       57
+ID:        7666
+Email:     bobby.lee7666@marsmission.com
+Password:  h9$S2Q!$
+Pod:       Pod B - 4
+Note:      Is a published author.
+```
 
-  Output:
-    No humans found with that last name.
+## Case 2: Invalid First Name
+
+**Input:**
+
+- First Name (string): `211` or a symbol
+
+**Output:**
+
+```text
+Invalid name. Please use letters only.
+(Prompt) First Name
+```
+
+## Case 3: Invalid Age
+
+**Input:**
+
+- Age (string): `0`, a letter, a symbol, or a negative number such as `-1`, `-2`, `-3`, or `-4`
+
+**Output:**
+
+```text
+Invalid age. Please enter a valid number.
+(Prompt) Age:
+```
+
+# Test Number 2: Search for a Human
+
+## Case 1: Existing Last Name
+
+**Input:**
+
+- Last Name (string): `Snow`
+
+**Output:**
+
+```text
+Snow, John | Pod: Pod A - 1
+Notes: Claims to have seen a UFO once.
+```
+
+## Case 2: Unrecognized Last Name
+
+**Input:**
+
+- Last Name (string): a name that does not exist, or letters and symbols
+
+**Output:**
+
+```text
+No humans found with that last name.
+```
 
 # Test Number 3: Admin Report
 
-  Inputs:
-    password(str): (wrong password)
+## Case 1: Incorrect Password
 
-  output:
-    Incorrect password. Access denied.
+**Input:**
 
-  Inputs:
-    password = Mars2026
+- Password (string): wrong password
 
-  Output:
-    Displays the report in columns:
-      ID
-      First Name
-      Last Name
-      Email
-      Password
-    
+**Output:**
+
+```text
+Incorrect password. Access denied.
+```
+
+## Case 2: Correct Password
+
+**Input:**
+
+- Password (string): `Mars2026`
+
+**Output:**
+
+The report is displayed in columns:
+
+- ID
+- First Name
+- Last Name
+- Email
+- Password
